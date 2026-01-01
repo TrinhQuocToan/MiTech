@@ -1,0 +1,15 @@
+import About from '@/components/About'
+import Header from '@/components/Header'
+import Footer from '@/components/Footer'
+
+export default function AboutPage() {
+    return (
+        <div className="flex flex-col min-h-screen">
+            <Header />
+            <main className="flex-1 pt-20">
+                <About />
+            </main>
+            <Footer />
+        </div>
+    )
+}
