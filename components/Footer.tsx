@@ -56,7 +56,7 @@ export default function Footer() {
                         <div className="footer-social">
                             <p className="footer-social-title">Theo dõi chúng tôi</p>
                             <div className="footer-social-links">
-                                <a href="#" aria-label="Facebook" className="footer-social-link facebook">
+                                <a href="https://www.facebook.com/profile.php?id=61583955702748" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="footer-social-link facebook">
                                     <Facebook className="h-5 w-5" />
                                 </a>
                                 <a href="#" aria-label="Youtube" className="footer-social-link youtube">

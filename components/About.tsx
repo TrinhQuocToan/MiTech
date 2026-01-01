@@ -64,13 +64,14 @@ export default function About({ data }: AboutProps) {
                         {/* Quote/Slogan */}
                         <div className="about-quote">
                             <p className="about-quote-text">
-                                "Mỗi một vùng đất lớn mạnh đều khởi nguồn từ những{' '}
-                                <span className="about-quote-highlight">dòng sông lớn</span>"
+                                "Công nghệ không chỉ là công cụ, mà là{' '}
+                                <span className="about-quote-highlight">nền tảng cốt lõi</span>{' '}
+                                để doanh nghiệp phát triển bền vững"
                             </p>
                             <p className="about-quote-description">
-                                Không có gì là nơi phát tích các nền văn minh, một con sông còn mang sự
-                                minh dẫn đất, Có người cho rằng nơi đó là miền nguồn thịnh vượng cho cả
-                                vùng đất.
+                                Chúng tôi tin rằng chuyển đổi số thành công bắt đầu từ việc hiểu rõ bản chất
+                                kinh doanh và ứng dụng công nghệ phù hợp. MiTech đồng hành cùng doanh nghiệp
+                                từ ý tưởng đến triển khai, tạo ra giá trị thực sự từ công nghệ.
                             </p>
                         </div>
 

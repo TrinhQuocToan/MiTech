@@ -20,7 +20,7 @@ export default function Contact({ data }: ContactProps) {
         address: 'Việt Nam',
         socialLinks: {
             linkedin: 'https://linkedin.com',
-            facebook: 'https://facebook.com',
+            facebook: 'https://www.facebook.com/profile.php?id=61583955702748',
             twitter: 'https://twitter.com',
             github: 'https://github.com',
         },
