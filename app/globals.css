@@ -119,6 +119,52 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Hide Next.js development indicator and DevTools */
+#__next-build-watcher {
+  display: none !important;
+}
+
+nextjs-portal {
+  display: none !important;
+}
+
+/* Hide all Next.js DevTools panels */
+#__next-dev-overlay {
+  display: none !important;
+}
+
+#__next-error {
+  display: none !important;
+}
+
+[data-nextjs-dialog-overlay] {
+  display: none !important;
+}
+
+[data-nextjs-toast] {
+  display: none !important;
+}
+
+/* Hide Turbopack/Webpack indicators */
+#webpack-dev-server-client-overlay {
+  display: none !important;
+}
+
+/* Hide bottom-left development panel */
+#__next-route-announcer {
+  display: none !important;
+}
+
+/* Generic hiding for any potential dev tool portals */
+div[id^="__next"] {
+  display: none !important;
+}
+
+/* Re-show the actual Next.js root */
+#__next {
+  display: block !important;
+}
+
 /* Custom scrollbar */
 ::-webkit-scrollbar {
   width: 12px;
